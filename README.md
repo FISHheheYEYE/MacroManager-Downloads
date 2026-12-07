@@ -12,7 +12,7 @@ For portable use, open **MacroManager.exe** directly. No separate .NET, AutoHotk
 
 **Do not download GitHub's “Source code (zip)” or use “Code → Download ZIP”.** This repository contains download instructions, not the application. The runnable app is the ZIP attached under **Releases → Assets**.
 
-If this repository is private, sign in with the owner account or an invited tester account to access its releases. A 404 while signed out does not mean the installer is missing.
+This download is public: **no GitHub account or sign-in is required**. The development source is kept in a separate private repository.
 
 ## Old Easy Mode
 
