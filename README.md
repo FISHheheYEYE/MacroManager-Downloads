@@ -2,17 +2,21 @@
 
 ## Download the application
 
-**[Download Macro Manager 0.2.0 for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.2.0/MacroManager-Windows-x64.zip)**
+**[Download Macro Manager 0.3.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.3.0/MacroManager-Setup.exe)**
 
-1. Download **MacroManager-Windows-x64.zip** using the link above.
-2. Right-click the ZIP and choose **Extract All**.
-3. Open the extracted folder and double-click **Install.cmd**.
+1. Download **MacroManager-Setup.exe** using the link above.
+2. Double-click it and choose **Install**.
+3. Choose **Finish** to open Macro Manager. Next time, open it from the Start menu.
 
-For portable use, open **MacroManager.exe** directly. No separate .NET, AutoHotkey, development tools or ChatGPT subscription is needed. The application works offline after download.
+One download installs everything; no manual extraction or folder searching is needed. Requires Windows 10 x64 (1903 or newer) or Windows 11 x64. No administrator rights are needed for the default install location. No separate .NET, AutoHotkey, development tools or ChatGPT subscription is needed. The installer and application work offline after download. Close Macro Manager before running a newer installer; your recordings and settings are preserved.
 
-**Do not download GitHub's “Source code (zip)” or use “Code → Download ZIP”.** This repository contains download instructions, not the application. The runnable app is the ZIP attached under **Releases → Assets**.
+**Do not download GitHub's “Source code (zip)” or use “Code → Download ZIP”.** This repository contains download instructions. The installer is **MacroManager-Setup.exe** under **Releases → Assets**.
 
 This download is public: **no GitHub account or sign-in is required**. The development source is kept in a separate private repository.
+
+## Focus safety
+
+**Settings → Safety → Force stop when another window gains focus** is on by default. Switching to another window stops playback and releases held keys/buttons, including when the other window belongs to the same application. Turn it off for macros that intentionally switch windows. Existing saved choices are preserved during updates.
 
 ## Old Easy Mode
 
