@@ -2,11 +2,13 @@
 
 ## Download the application
 
-**[Download Macro Manager 0.3.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.3.0/MacroManager-Setup.exe)**
+**[Download Macro Manager 0.3.1 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.3.1/MacroManager-Setup.exe)**
 
 1. Download **MacroManager-Setup.exe** using the link above.
-2. Double-click it and choose **Install**.
-3. Choose **Finish** to open Macro Manager. Next time, open it from the Start menu.
+2. Double-click it. Type your preferred **Install location** or click **Browse** to select or create a folder. You can keep the suggested location.
+3. Click **Install**, then **Finish** to open Macro Manager. Next time, open it from the Start menu.
+
+Choose a new, empty or existing Macro Manager folder that your account can write to, such as `D:\Apps\MacroManager`. For updates, select the same installation location. Recordings and settings stay in your local application-data folder.
 
 One download installs everything; no manual extraction or folder searching is needed. Requires Windows 10 x64 (1903 or newer) or Windows 11 x64. No administrator rights are needed for the default install location. No separate .NET, AutoHotkey, development tools or ChatGPT subscription is needed. The installer and application work offline after download. Close Macro Manager before running a newer installer; your recordings and settings are preserved.
 
