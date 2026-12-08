@@ -2,7 +2,7 @@
 
 ## Download the application
 
-**[Download Macro Manager 0.3.1 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.3.1/MacroManager-Setup.exe)**
+**[Download Macro Manager 0.4.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.4.0/MacroManager-Setup.exe)**
 
 1. Download **MacroManager-Setup.exe** using the link above.
 2. Double-click it. Type your preferred **Install location** or click **Browse** to select or create a folder. You can keep the suggested location.
@@ -15,6 +15,12 @@ One download installs everything; no manual extraction or folder searching is ne
 **Do not download GitHub's “Source code (zip)” or use “Code → Download ZIP”.** This repository contains download instructions. The installer is **MacroManager-Setup.exe** under **Releases → Assets**.
 
 This download is public: **no GitHub account or sign-in is required**. The development source is kept in a separate private repository.
+
+## Playback duration and recording countdown
+
+Playback defaults to **unlimited duration (∞)**. In **Settings → Playback**, turn off **Unlimited playback duration** and enter **Stop after (minutes)** to choose a limit. Enable **Repeat continuously** if you want a macro to keep repeating; unlimited duration alone does not repeat a completed macro.
+
+Recording starts **instantly by default**. For preparation time, enable **Settings → Recording → Use a countdown before recording**. The enabled delay starts at **3 seconds** and can be changed. Playback keeps its own countdown for selecting the target window. These defaults also apply when upgrading from 0.3.x, and later choices are saved.
 
 ## Focus safety
 
