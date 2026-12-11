@@ -2,7 +2,7 @@
 
 ## Download the application
 
-**[Download Macro Manager 0.4.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.4.0/MacroManager-Setup.exe)**
+**[Download Macro Manager 0.5.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.5.0/MacroManager-Setup.exe)**
 
 1. Download **MacroManager-Setup.exe** using the link above.
 2. Double-click it. Type your preferred **Install location** or click **Browse** to select or create a folder. You can keep the suggested location.
@@ -15,6 +15,14 @@ One download installs everything; no manual extraction or folder searching is ne
 **Do not download GitHub's “Source code (zip)” or use “Code → Download ZIP”.** This repository contains download instructions. The installer is **MacroManager-Setup.exe** under **Releases → Assets**.
 
 This download is public: **no GitHub account or sign-in is required**. The development source is kept in a separate private repository.
+
+## Image recognition
+
+Open **Images**, add a rule and select the macro to run. Import small PNG/BMP reference crops or use **Win+Shift+S → Paste image** in the rule editor. Arrange rules with **Up/Down**; the highest-priority eligible match wins.
+
+Use **Test enabled rules** first: select the target within three seconds and matching highlights the picture without sending input. **Start monitoring** runs the assigned macro when a match is confirmed. A picture must disappear before it can trigger again. F9 stops monitoring, F10 pauses/resumes, and Ctrl+Alt+F12 remains emergency stop. In Old Easy Mode, use **Options → Images…**.
+
+References must match the displayed size. This first version supports visible PNG/BMP-style template matching, not OCR or variable counters. Imports leave rules disabled; the app never starts monitoring automatically. Libraries now use format 4, so keep a backup before downgrading to an older app.
 
 ## Playback duration and recording countdown
 
