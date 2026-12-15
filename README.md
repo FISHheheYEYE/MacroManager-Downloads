@@ -2,7 +2,7 @@
 
 ## Download the application
 
-**[Download Macro Manager 0.5.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.5.0/MacroManager-Setup.exe)**
+**[Download Macro Manager 0.6.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.6.0/MacroManager-Setup.exe)**
 
 1. Download **MacroManager-Setup.exe** using the link above.
 2. Double-click it. Type your preferred **Install location** or click **Browse** to select or create a folder. You can keep the suggested location.
@@ -20,9 +20,15 @@ This download is public: **no GitHub account or sign-in is required**. The devel
 
 Open **Images**, add a rule and select the macro to run. Import small PNG/BMP reference crops or use **Win+Shift+S → Paste image** in the rule editor. Arrange rules with **Up/Down**; the highest-priority eligible match wins.
 
-Use **Test enabled rules** first: select the target within three seconds and matching highlights the picture without sending input. **Start monitoring** runs the assigned macro when a match is confirmed. A picture must disappear before it can trigger again. F9 stops monitoring, F10 pauses/resumes, and Ctrl+Alt+F12 remains emergency stop. In Old Easy Mode, use **Options → Images…**.
+Leave **Search the entire screen (all monitors)** enabled. Detection watches visible pictures while you use other apps; no target-window selection is needed. **Test enabled rules** highlights one match without changing focus or sending input. **Start monitoring** keeps watching and runs assigned macros.
 
-References must match the displayed size. This first version supports visible PNG/BMP-style template matching, not OCR or variable counters. Imports leave rules disabled; the app never starts monitoring automatically. Libraries now use format 4, so keep a backup before downgrading to an older app.
+If a picture only triggers once, open its rule and choose **Repeat while visible (after cooldown)**. **Once per appearance** requires the picture to be observed missing before another run. The default cooldown is three seconds after the macro finishes. Detection pauses during macro execution, so use Repeat if a picture disappears and returns during the macro.
+
+By default, a confirmed match waits for **two seconds without keyboard/mouse activity** before activating the matching window and starting the macro. Change **Wait for idle (s)** to 0 for immediate execution. Macros still share your keyboard and pointer; they cannot run independently of your input. Recorded clicks are not automatically moved to the matching picture.
+
+Use **Settings help** for explanations of tolerance, confirmation scans, cooldown, scan pause and delays. **Last check** and Activity show why a rule is waiting. New rules use colour tolerance 10; existing rules retain their saved value. References must match the displayed size and cannot be hidden behind another window. This is template matching, not OCR or variable counters.
+
+F9 disarms monitoring, F10 pauses/resumes, and Ctrl+Alt+F12 remains emergency stop. Switching apps while scanning keeps detection running. With focus safety enabled, changing focus during a triggered macro stops that macro and returns to monitoring. In Old Easy Mode, use **Options → Images…**. Imported rules stay disabled; monitoring never starts automatically. Libraries now use format 5 and read formats 1–4, so keep a backup before downgrading.
 
 ## Playback duration and recording countdown
 
