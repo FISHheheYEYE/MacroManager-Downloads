@@ -2,7 +2,7 @@
 
 ## Download the application
 
-**[Download Macro Manager 0.6.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.6.0/MacroManager-Setup.exe)**
+**[Download Macro Manager 0.7.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.7.0/MacroManager-Setup.exe)**
 
 1. Download **MacroManager-Setup.exe** using the link above.
 2. Double-click it. Type your preferred **Install location** or click **Browse** to select or create a folder. You can keep the suggested location.
@@ -15,6 +15,14 @@ One download installs everything; no manual extraction or folder searching is ne
 **Do not download GitHub's “Source code (zip)” or use “Code → Download ZIP”.** This repository contains download instructions. The installer is **MacroManager-Setup.exe** under **Releases → Assets**.
 
 This download is public: **no GitHub account or sign-in is required**. The development source is kept in a separate private repository.
+
+
+
+## On-screen playback status
+
+A small translucent box in the top-right corner shows the running macro, **Press F9 to stop** (or your configured stop key), completed loops and elapsed run time. **Ctrl+Alt+F12** remains the emergency shortcut. The box stays visible while Macro Manager is minimized and allows clicks through to the application underneath.
+
+Paused playback is labelled, and the timer pauses too. Loops count complete passes through the macro, not unfinished attempts or individual segment repeats. Normal playback starts fresh; each image rule keeps its own totals across triggers until monitoring restarts. The box hides when execution ends or returns to image monitoring. Preview is labelled as sending no input.
 
 ## Image recognition
 
