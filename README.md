@@ -2,7 +2,7 @@
 
 ## Download the application
 
-**[Download Macro Manager 0.7.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.7.0/MacroManager-Setup.exe)**
+**[Download Macro Manager 0.8.0 Setup for Windows x64](https://github.com/FISHheheYEYE/MacroManager-Downloads/releases/download/v0.8.0/MacroManager-Setup.exe)**
 
 1. Download **MacroManager-Setup.exe** using the link above.
 2. Double-click it. Type your preferred **Install location** or click **Browse** to select or create a folder. You can keep the suggested location.
@@ -34,9 +34,15 @@ If a picture only triggers once, open its rule and choose **Repeat while visible
 
 By default, a confirmed match waits for **two seconds without keyboard/mouse activity** before activating the matching window and starting the macro. Change **Wait for idle (s)** to 0 for immediate execution. Macros still share your keyboard and pointer; they cannot run independently of your input. Recorded clicks are not automatically moved to the matching picture.
 
-Use **Settings help** for explanations of tolerance, confirmation scans, cooldown, scan pause and delays. **Last check** and Activity show why a rule is waiting. New rules use colour tolerance 10; existing rules retain their saved value. References must match the displayed size and cannot be hidden behind another window. This is template matching, not OCR or variable counters.
+Open **Images → Edit → Picture size** to search a range of sizes (default **50%–200% in 5% steps**), an exact width/height, or the original size only. References can be up to **1024 × 1024**, and matching sizes up to **2048 × 2048**. Smaller steps take longer but try more sizes. This is a finite search; if a resized picture is missed, use finer steps, exact dimensions, a little more colour tolerance or another crop. Pictures still need to be visible.
 
-F9 disarms monitoring, F10 pauses/resumes, and Ctrl+Alt+F12 remains emergency stop. Switching apps while scanning keeps detection running. With focus safety enabled, changing focus during a triggered macro stops that macro and returns to monitoring. In Old Easy Mode, use **Options → Images…**. Imported rules stay disabled; monitoring never starts automatically. Libraries now use format 5 and read formats 1–4, so keep a backup before downgrading.
+Use **Settings help** for explanations of size, tolerance, confirmation scans, cooldown, scan pause and delays. **Last check** and Activity show why a rule is waiting. New rules use colour tolerance 10; existing rules retain their saved value. This is template matching, not OCR or variable counters.
+
+F9 disarms monitoring, F10 pauses/resumes, and Ctrl+Alt+F12 remains emergency stop. Switching apps while scanning keeps detection running. With focus safety enabled, changing focus during a triggered macro stops that macro and returns to monitoring. In Old Easy Mode, use **Options → Images…**. Imported rules stay disabled; monitoring never starts automatically. Libraries now use format 6 and read formats 1–5, so keep a backup before downgrading.
+
+## Windows screen resolution
+
+Open **Settings → Screen resolution…** while automation is stopped. Choose a supported display mode and preview it for 15 seconds. **Revert now**, closing the dialog or letting the timer expire restores the previous mode. **Keep for this Windows session** retains it temporarily; the dialog also links to Windows Display settings for persistent changes. These controls change the actual desktop, separately from the picture sizes used for matching.
 
 ## Playback duration and recording countdown
 
